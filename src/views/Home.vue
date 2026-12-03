@@ -4,6 +4,7 @@ import Footer from "../components/Footer.vue";
 import { ref } from "vue";
 import { useRouter } from "vue-router";
 import Partners from "../components/Partners.vue";
+import hero from "../components/hero.vue";
 
 const router = useRouter();
 const desktopImage = ref("/heroA.jpg");
@@ -26,13 +27,14 @@ const navigateToAbout = () => {
 <template>
   <div>
     <Navbar />
+    <hero />
 
     <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="hero-overlay"></div>
+    <!-- <section class="hero-section">
+      <div class="hero-overlay"></div> -->
 
       <!-- Background Images -->
-      <div class="hero-background desktop-bg">
+      <!-- <div class="hero-background desktop-bg">
         <img
           :src="desktopImage"
           alt="Apexcel Ventures - Developing Leaders"
@@ -45,10 +47,10 @@ const navigateToAbout = () => {
           alt="Apexcel Ventures - Developing Leaders"
           class="background-image"
         />
-      </div>
+      </div> -->
 
       <!-- Hero Content -->
-      <div class="container">
+      <!-- <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-8 col-md-10 col-12 text-center">
             <p class="intro-statement">We build:</p>
@@ -76,7 +78,7 @@ const navigateToAbout = () => {
           </div>
         </div>
       </div>
-    </section>
+    </section> -->
 
     <!-- Who We Are Section -->
     <section id="who-we-are" class="who-we-are-section">
