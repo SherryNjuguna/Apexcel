@@ -7,11 +7,10 @@ const router = useRouter();
 // Photos live in /public/hero/ (hero-1.jpg + hero-1-m.jpg for mobile, etc.)
 // `position` = which part of the photo stays visible when it is cropped.
 const slides = [
-  { id: 1, alt: "Girls holding their Ayana mentorship completion certificates", position: "50% 40%" },
-  { id: 2, alt: "Facilitator presenting to participants at an Apexcel soft skills session", position: "30% 45%" },
-  { id: 3, alt: "Participant asking a question during an Apexcel session", position: "45% 40%" },
-  { id: 4, alt: "Apexcel facilitators and participants after a training day", position: "50% 40%" },
-  { id: 5, alt: "Young people collaborating in a group workshop", position: "45% 50%" },
+  { id: 1, alt: "one", position: "50% 40%" },
+  { id: 2, alt: "two", position: "30% 45%" },
+  { id: 3, alt: "three", position: "45% 40%" },
+  { id: 4, alt: "four", position: "50% 40%" },
 ];
 
 const INTERVAL = 6000;
