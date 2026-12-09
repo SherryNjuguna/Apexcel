@@ -13,6 +13,7 @@ const navLinks = [
   { label: "HOME", to: "/", icon: "fas fa-home" },
   { label: "ABOUT US", to: "/about", icon: "fas fa-info-circle" },
   { label: "PROGRAMS", to: "/programs", icon: "fas fa-graduation-cap" },
+  { label: "IMPACT", to: "/impact", icon: "fas fa-chart-line" },
   { label: "CONTACT US", to: "/contact", icon: "fas fa-envelope" }
 ];
 

@@ -32,9 +32,15 @@ const routes = [
                 path: '/entrepreneurship',
                 component:Entrepreneurship,
                 }, 
+                { 
+                  path: "/impact/:slug", 
+                  component: () => import("../views/EventRecap.vue") 
+                },
+                { 
+                  path: "/impact", 
+                  component: () => import("../views/Impact.vue") 
+                },
 
-
-  // Add more routes here as needed
 ]
 
 const router = createRouter({
